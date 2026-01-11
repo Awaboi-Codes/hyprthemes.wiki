@@ -5,10 +5,19 @@ A theme is a set of configs that you can swap out to make your computer's deskto
 ## **Config**
 
 ### Files
-the Files header states the files that are going to be copied
+the folders header states the folders that are going to be copied
 ```json
 {
-  "Files": [
+  "folders": [
+    "~/.config/hypr"
+  ]
+}
+```
+
+the files header states the files that are going to be copied
+```json
+{
+  "files": [
     "~/.config/hypr/hyprland.conf"
   ]
 }
