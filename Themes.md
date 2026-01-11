@@ -8,9 +8,9 @@ A theme is a set of configs that you can swap out to make your computer's deskto
 the folders header states the folders that are going to be copied
 ```json
 {
-  "folders": [
-    "~/.config/hypr"
-  ]
+  "folders": {
+    "hyprland"="~/.config/hypr"
+  }
 }
 ```
 
@@ -18,7 +18,7 @@ the files header states the files that are going to be copied
 ```json
 {
   "files": [
-    "~/.config/hypr/hyprland.conf"
+    "hyprland-config"="~/.config/hypr/hyprland.conf"
   ]
 }
 ```
