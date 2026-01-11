@@ -9,7 +9,7 @@ the folders header states the folders that are going to be copied
 ```json
 {
   "folders": {
-    "hyprland"="~/.config/hypr"
+    "hyprland"" "~/.config/hypr"
   }
 }
 ```
@@ -17,8 +17,8 @@ the folders header states the folders that are going to be copied
 the files header states the files that are going to be copied
 ```json
 {
-  "files": [
-    "hyprland-config"="~/.config/hypr/hyprland.conf"
-  ]
+  "files": {
+    "hyprland-config": "~/.config/hypr/hyprland.conf"
+  }
 }
 ```
