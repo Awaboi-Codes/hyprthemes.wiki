@@ -9,7 +9,7 @@ the folders header states the folders that are going to be copied
 ```json
 {
   "folders": {
-    "hyprland"" "~/.config/hypr"
+    "hyprland": "~/.config/hypr"
   }
 }
 ```
