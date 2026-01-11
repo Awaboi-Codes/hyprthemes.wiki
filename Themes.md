@@ -15,6 +15,7 @@ the folders header states the folders that are going to be copied
 ```
 
 the files header states the files that are going to be copied
+WARNING: this is untested
 ```json
 {
   "files": {
